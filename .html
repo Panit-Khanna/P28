@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>A handy toolbox for types(apart from changing to a number).</h2><p>Check Page source after clicking the second button  </p>
+    <button onclick="qwert()">Check type</button>
+    <button onclick="gut()">Change to string format</button>
+    <script>
+        function qwert() {
+            var x = 763;
+            document.write(typeof (x));
+        }
+        function gut() {
+            let score = 776;
+            console.log(typeof score)
+            score = String(score)
+            console.log(typeof score);
+        }
+    </script>
+    
+</body>
+
+</html>
